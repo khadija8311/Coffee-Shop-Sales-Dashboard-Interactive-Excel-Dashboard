@@ -8,6 +8,8 @@ Dataset
 Records: 9,972 Transactions
 Domain: Coffee Shop Sales
 Tool: Microsoft Excel
+
+
 Dashboard Features
 ☕ KPI Cards (Transactions, Quantity Sold, Revenue, Profit)
 📅 Year & Month Interactive Slicers
@@ -19,6 +21,7 @@ Dashboard Features
 🥧 Revenue Distribution by City
 📅 Year-over-Year Revenue Analysis
 ⚡ Fully Interactive Dashboard using Pivot Tables & Pivot Charts
+
 Tools & Skills Used
 Microsoft Excel
 Pivot Tables
@@ -30,6 +33,7 @@ Data Cleaning
 Data Analysis
 KPI Reporting
 Data Visualization
+
 Business Insights
 Analyzed 9,972 customer transactions across multiple years.
 Tracked 14,117 total units sold.
